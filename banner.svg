@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#181410"/>
+      <stop offset="100%" stop-color="#100E0B"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bg)"/>
+
+  <!-- Top gold border -->
+  <rect x="0" y="0" width="1200" height="3" fill="#C4993A"/>
+
+  <!-- Bottom gold border -->
+  <rect x="0" y="297" width="1200" height="3" fill="#C4993A"/>
+
+  <!-- Corner brackets -->
+  <polyline points="52,32 52,18 68,18" stroke="#C4993A" stroke-width="1" fill="none" opacity="0.35"/>
+  <polyline points="1132,18 1148,18 1148,32" stroke="#C4993A" stroke-width="1" fill="none" opacity="0.35"/>
+  <polyline points="52,268 52,282 68,282" stroke="#C4993A" stroke-width="1" fill="none" opacity="0.35"/>
+  <polyline points="1132,282 1148,282 1148,268" stroke="#C4993A" stroke-width="1" fill="none" opacity="0.35"/>
+
+  <!-- Thin vertical side rules -->
+  <rect x="52" y="32" width="1" height="236" fill="#C4993A" opacity="0.12"/>
+  <rect x="1147" y="32" width="1" height="236" fill="#C4993A" opacity="0.12"/>
+
+  <!-- Cross — centered at (600, 105) -->
+  <!-- Vertical bar: 18px wide, 178px tall; x 591-609, y 17-195 -->
+  <rect x="591" y="17" width="18" height="178" rx="1" fill="#C4993A"/>
+  <!-- Horizontal bar: 128px wide, 18px tall; x 536-664, y 77-95 -->
+  <rect x="536" y="77" width="128" height="18" rx="1" fill="#C4993A"/>
+
+  <!-- Cross serif caps -->
+  <!-- Top cap -->
+  <rect x="579" y="15" width="42" height="5" rx="1" fill="#C4993A"/>
+  <!-- Bottom cap -->
+  <rect x="579" y="193" width="42" height="5" rx="1" fill="#C4993A"/>
+  <!-- Left cap -->
+  <rect x="534" y="67" width="5" height="38" rx="1" fill="#C4993A"/>
+  <!-- Right cap -->
+  <rect x="661" y="67" width="5" height="38" rx="1" fill="#C4993A"/>
+
+  <!-- Small diamond accents flanking the cross -->
+  <polygon points="512,86 517,91 512,96 507,91" fill="#C4993A" opacity="0.45"/>
+  <polygon points="688,86 693,91 688,96 683,91" fill="#C4993A" opacity="0.45"/>
+
+  <!-- Thin horizontal lines flanking the cross -->
+  <line x1="80" y1="86" x2="497" y2="86" stroke="#C4993A" stroke-width="0.6" opacity="0.22"/>
+  <line x1="703" y1="86" x2="1120" y2="86" stroke="#C4993A" stroke-width="0.6" opacity="0.22"/>
+
+  <!-- Main title -->
+  <text
+    x="600" y="244"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="42"
+    font-weight="normal"
+    text-anchor="middle"
+    fill="#E8E1D4"
+    letter-spacing="3">Un Tradi en el Novus Ordo</text>
+
+  <!-- Subtitle line above title -->
+  <line x1="340" y1="223" x2="860" y2="223" stroke="#C4993A" stroke-width="0.7" opacity="0.4"/>
+
+  <!-- Tagline -->
+  <text
+    x="600" y="274"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="14"
+    font-style="italic"
+    text-anchor="middle"
+    fill="#C4993A"
+    letter-spacing="1.5">Restaurando la cultura cat&#xF3;lica &#xB7; Est. MMXVII</text>
+</svg>

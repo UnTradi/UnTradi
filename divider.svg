@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 28" width="800" height="28">
+  <!-- Left line -->
+  <line x1="0" y1="14" x2="369" y2="14" stroke="#C4993A" stroke-width="0.8" opacity="0.32"/>
+  <!-- Left diamond -->
+  <polygon points="375,10 380,14 375,18 370,14" fill="#C4993A" opacity="0.45"/>
+  <!-- Center cross -->
+  <rect x="397" y="5" width="6" height="18" rx="0.5" fill="#C4993A" opacity="0.75"/>
+  <rect x="390" y="11" width="20" height="6" rx="0.5" fill="#C4993A" opacity="0.75"/>
+  <!-- Right diamond -->
+  <polygon points="425,10 430,14 425,18 420,14" fill="#C4993A" opacity="0.45"/>
+  <!-- Right line -->
+  <line x1="431" y1="14" x2="800" y2="14" stroke="#C4993A" stroke-width="0.8" opacity="0.32"/>
+</svg>
